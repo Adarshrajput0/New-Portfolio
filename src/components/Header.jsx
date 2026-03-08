@@ -2,7 +2,7 @@ import passport from "../assets/passport.png";
 import { Github, Linkedin } from "lucide-react";
 import { useEffect, useState } from "react";
 
-const roles = ["Full Stack Developer", "Software Developer"];
+const roles = ["Full Stack Developer", "Software Engineer"];
 
 const Header = () => {
   const [currentRole, setCurrentRole] = useState(0);
@@ -15,7 +15,7 @@ const Header = () => {
   }, []);
 
   return (
-    <header className="relative p-12 flex flex-col md:flex-row justify-between items-center overflow-hidden bg-gradient-to-br from-gray-900 via-gray-800 to-black text-white rounded-b-3xl">
+    <header className="mt-16 mx-6 relative p-12 flex flex-col md:flex-row justify-between items-center overflow-hidden bg-gradient-to-br from-gray-900 via-gray-800 to-black text-white rounded-[2rem]">
       {/* Background Premium Glow Layers */}
       <div className="absolute -top-40 -left-40 w-[36rem] h-[36rem] bg-yellow-500/20 rounded-full blur-[180px] animate-pulse-slow"></div>
       <div className="absolute -bottom-40 -right-40 w-[36rem] h-[36rem] bg-purple-500/20 rounded-full blur-[180px] animate-pulse-slow"></div>
@@ -58,13 +58,19 @@ const Header = () => {
       </div>
 
       {/* Profile Image */}
-      <div className="relative z-10 mt-8 md:mt-0">
-        <div className="absolute -inset-5 -z-10 rounded-full bg-gradient-to-tr from-yellow-400 via-pink-400 to-purple-400 blur-3xl opacity-80 animate-spin-slow"></div>
-        <img
-          src={passport}
-          alt="Profile"
-          className="w-48 h-48 md:w-56 md:h-56 rounded-full border-4 border-white/90 shadow-[0_0_60px_rgba(255,255,255,0.6)] object-cover transition-all duration-500 hover:scale-110 hover:shadow-[0_0_70px_rgba(255,255,255,0.8)]"
-        />
+      <div className="flex justify-center items-center mt-8 md:mt-0 relative z-10">
+        <div className="relative">
+          <div className="absolute -inset-5 -z-10 rounded-full bg-gradient-to-tr from-yellow-400 via-pink-400 to-purple-400 blur-3xl opacity-80 animate-spin-slow"></div>
+
+          <img
+            src={passport}
+            alt="Profile"
+            className="w-48 h-48 md:w-56 md:h-56 rounded-full border-4 border-white/90 
+  shadow-[0_0_60px_rgba(255,255,255,0.6)] object-cover object-[center_15%] 
+  transition-all duration-500 hover:scale-110 
+  hover:shadow-[0_0_70px_rgba(255,255,255,0.8)]"
+          />
+        </div>
       </div>
 
       {/* Animations CSS */}
